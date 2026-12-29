@@ -1,6 +1,6 @@
 # 💫 About Me:
-🧑🏻‍🎓 I’m currently studying Computer Science and BioChemsitry at Oberlin College <br> 🖥️ I've had Five Technical Internships throughout my undergraduate career so far working as a BackEnd Software Engineer, FullStack Software Engineer, and Machine Learning Engineer <br>🩸 I am currently helping Odola Labs, a startup, building synthetic blood through Biological Machine Learning Models<br>⚡ Fun fact: I am also a College Varsity Baseball Pitching Coach
-
+🧑🏻‍🎓 I’m currently studying Computer Science and BioChemsitry at Oberlin College <br> 
+🖥️ I am currently interning at Amazing Energy Solutions where I am building their internal platform mino working on cache implementation, data persistence, and their cloud infrastructure.<br>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yongwooandersonpark) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yandersonpark1@gmail.com) 
